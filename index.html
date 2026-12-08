@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#03040a">
+  <meta name="description" content="aCoDeR — Personal portfolio">
+  <title>aCoDeR — Portfolio</title>
+</head>
+<body>
+  <canvas id="space"></canvas>
+
+  <div class="grain"></div>
+  <div class="vignette"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#home">aCoDeR<span>.</span></a>
+    <div class="topbar-right">
+      <span class="status-dot"></span>
+      <span>PERSONAL PORTFOLIO</span>
+    </div>
+  </header>
+
+  <main>
+    <section class="scene-section" id="home" data-scene="0">
+      <div class="content hero">
+        <p class="eyebrow">HELLO, I'M</p>
+        <h1>aCoDeR<span>.</span></h1>
+        <p class="hero-copy">
+          I build things with code, explore security,
+          and learn by making projects.
+        </p>
+        <a class="scroll-hint" href="#about">
+          <span class="scroll-line"></span>
+          SCROLL TO EXPLORE
+        </a>
+      </div>
+    </section>
+
+    <section class="scene-section" id="about" data-scene="1">
+      <div class="content">
+        <p class="eyebrow">A LITTLE ABOUT ME</p>
+        <h2>Curiosity,<br><span class="gradient-text">turned into code.</span></h2>
+        <p class="body-copy">
+          I'm interested in programming, cybersecurity and how
+          systems work. Most of what I learn comes from building
+          things, testing ideas and figuring out what breaks.
+        </p>
+      </div>
+    </section>
+
+    <section class="scene-section project-section" id="secscript" data-scene="2">
+    
+    
+      <div class="content project-content">
+        <p class="eyebrow">01 / FEATURED PROJECT</p>
+        <h2>Sec<span class="accent-cyan">Script</span></h2>
+        <p class="project-subtitle">A scripting language for security-focused tasks.</p>
+        <p class="body-copy">
+          SecScript is a language I’m building to make security
+          workflows easier to write. It brings networking, web
+          operations, cryptography and remote connections into
+          one scripting environment, with its own grammar,
+          AST builder and interpreter.
+        </p>
+
+        <div class="tag-list">
+          <span>Python</span>
+          <span>Language Design</span>
+          <span>Networking</span>
+          <span>Cryptography</span>
+          <span>SSH</span>
+        </div>
+
+<div data-project-status="secscript" class="project-status status-active">
+  <span class="status-indicator"></span>
+  <span class="status-label">ACTIVE DEVELOPMENT</span>
+  <span class="status-description">
+    Under active development · Frequent updates
+  </span>
+</div>
+
+
+        
+<a class="project-link" href="https://github.com/acdr-code/Sec-Script"
+           target="_blank" rel="noopener noreferrer">
+          EXPLORE SECSCRIPT <span>↗</span>
+        </a>
+
+<a class="project-link secondary"
+   href="https://acdr-code.github.io/Sec-Script-Website/"
+   target="_blank" rel="noopener noreferrer">
+  PROJECT WEBSITE <span>↗</span>
+</a>
+
+      </div>
+    </section>
+
+    <section class="scene-section project-section" id="stronghold" data-scene="3">
+    
+    
+      <div class="content project-content">
+        <p class="eyebrow">02 / SECURITY PROJECT</p>
+        <h2>Strong<span class="accent-purple">hold</span></h2>
+        <p class="project-subtitle">Network anomaly detection and monitoring.</p>
+        <p class="body-copy">
+          Stronghold is a lightweight security monitoring project
+          that detects port scans and flood activity using an
+          Isolation Forest model. It combines Python, MySQL and
+          a Flask dashboard to make network events easier to inspect.
+        </p>
+
+        <div class="tag-list">
+          <span>Python</span>
+          <span>Machine Learning</span>
+          <span>Flask</span>
+          <span>MySQL</span>
+          <span>Security</span>
+        </div>
+
+<div data-project-status="stronghold" class="project-status status-complete">
+  <span class="status-indicator"></span>
+  <span class="status-label">COMPLETED</span>
+  <span class="status-description">
+    Development completed · Project finished
+  </span>
+</div>
+
+
+        <a class="project-link" href="https://github.com/acdr-code/Strong-hold"
+           target="_blank" rel="noopener noreferrer">
+          EXPLORE STRONGHOLD <span>↗</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="scene-section" id="contact" data-scene="4">
+      <div class="content contact-content">
+        <p class="eyebrow">GET IN TOUCH</p>
+        <h2>Find me<br><span class="gradient-text">out there.</span></h2>
+        <p class="body-copy">
+          You can find my work on GitHub or reach me by email.
+        </p>
+
+        <div class="contact-links">
+          <a href="https://github.com/acdr-code"
+             target="_blank" rel="noopener noreferrer">
+            <span>GITHUB</span>
+            <strong>github.com/acdr-code ↗</strong>
+          </a>
+          <a href="mailto:contact-acdr@proton.me">
+            <span>EMAIL</span>
+            <strong>contact-acdr@proton.me ↗</strong>
+          </a>
+        </div>
+
+        <p class="footer-note">© aCoDeR</p>
+      </div>
+    </section>
+  </main>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
